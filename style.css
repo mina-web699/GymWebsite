@@ -466,8 +466,8 @@ footer {
         flex-wrap: nowrap;
     }
     header nav a {
-        font-size: 13px; 
-        padding: 0 4px; 
+        font-size: 11px; 
+        padding: 0 2px; 
     }
     .hero-sec {
         justify-content: flex-start;
