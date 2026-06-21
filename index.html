@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 
 <head>
     <meta charset="UTF-8">
@@ -8,20 +8,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link
-        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Oxanium:wght@400;700&family=Rajdhani:wght=500;700&family=Tajawal:wght@400;700&display=swap"
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&family=Tajawal:wght@400;700&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="./style.css">
 
-    <title>Oxygen Gym</title>
-    <meta name="description"
-        content="🔥 خصم الصيف 50% من Oxygen Gym لفترة محدودة! أمن مكانك الآن وسجل بياناتك، وسيقوم الكابتن بالتواصل معك خلال ساعتين لتفعيل الاشتراك وبدء رحلة التغيير. 🦾">
-
-    <meta property="og:title" content="Oxygen Gym - احصل على خصم الصيف 50% الآن! 🦾">
-    <meta property="og:description"
-        content="🔥 لفترة محدودة جداً: سجل اسمك ورقمك وتواصل مع الكابتن فوراً لتفعيل اشتراكك وتأمين مكانك في أقوى عروض الصيف.">
-    <meta property="og:type" content="website">
-    <meta property="og:image" content="https://i.pinimg.com/736x/00/29/5b/00295b2be207e6f7897666817a2fe78c.jpg">
-    <meta property="og:url" content="https://yourwebsite.com">
+    <title>أكسجين جيم | Oxygen Gym</title>
+    <meta name="description" content="🔥 خصم الصيف 50% من Oxygen Gym لفترة محدودة! أمن مكانك الآن وسجل بياناتك.">
 
     <script type="module" src="https://cdnjs.cloudflare.com/ajax/libs/ionicons/7.1.2/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://cdnjs.cloudflare.com/ajax/libs/ionicons/7.1.2/ionicons/ionicons.js"></script>
@@ -29,131 +21,216 @@
 
 <body>
 
+    <button id="scrollTopBtn" title="العودة للأعلى">
+        <ion-icon name="arrow-up-outline"></ion-icon>
+    </button>
+
     <header>
-        <ion-icon name="barbell" class="logo"></ion-icon>
+        <div class="logo-container">
+            <ion-icon name="barbell" class="logo"></ion-icon>
+            <span class="logo-text">Oxyagn Gym</span>
+        </div>
         <nav>
-            <a href="#home">Home</a>
-            <a href="#services">Services</a>
-            <a href="#register">Join Now</a>
-            <a href="#about">About</a>
-            <a href="#contact">Contact</a>
+            <a href="#services">خدماتنا</a>
+            <a href="#gallery">المكان</a>
+            <a href="#faq">الأسئلة</a>
+            <a href="#contact">تواصل معنا</a>
+            <a href="#" id="openCalcBtn" class="nav-calc-btn" title="حاسبة السعرات">
+                <ion-icon name="calculator-outline"></ion-icon></a>
         </nav>
+
     </header>
 
     <main>
         <section class="hero-sec" id="home">
             <div class="hero-content">
-                <h1>Build Your Body, Shape Your <span class="neon-text">Future</span></h1>
-                <p>Premium equipment, expert trainers,<br> and the perfect environment to push your limits and <br>
-                    achieve your fitness goals.</p>
+                <h1>ابنِ جسمك، واصنع <span class="neon-text">مستقبلك</span></h1>
+                <p>أحدث الأجهزة، مدربين محترفين، والبيئة المثالية لتحطيم أرقامك وتحقيق أهدافك. لا تبحث عن أعذار، ابدأ
+                    التغيير اليوم!</p>
+                <button id="openFormBtn" class="hero-floating-btn">انضم إلينا الآن ⚡</button>
             </div>
         </section>
 
         <section class="services-section" id="services">
-            <h1 class="sec-title">Our Services</h1>
+            <h1 class="sec-title">خدماتنــــا</h1>
             <div class="services-container">
-                <div class="service-card">
+                <div class="service-card hidden-element">
                     <div class="card-header">
                         <ion-icon name="barbell" class="card-icon"></ion-icon>
-                        <h2>GYM MEMBERSHIP</h2>
+                        <h2>اشتراك الجيم</h2>
                     </div>
-                    <p class="card-desc">Access to premium bodybuilding machines, cardio zone, and a customized workout
-                        plan with professional coaches.</p>
-
+                    <p class="card-desc">دخول كامل لصالة الحديد، منطقة الكارديو، وجدول تدريبي مخصص مع مدربين محترفين.
+                    </p>
                     <div class="pricing-box">
-                        <h3>Available Plans:</h3>
+                        <h3>الأسعار المتاحة:</h3>
                         <ul>
-                            <li><span>1 Month "gym"</span> <strong>300 EGP</strong></li>
-                            <li><span>1 Month "gym and cardio"</span> <strong>400 EGP</strong></li>
-                            <li><span>3 Months</span> <strong>800 EGP</strong></li>
-                            <li><span>6 Months</span> <strong>1500 EGP</strong></li>
+                            <li><span>شهر (حديد فقط)</span> <strong>300 جنيه</strong></li>
+                            <li><span>شهر (حديد وكارديو)</span> <strong>400 جنيه</strong></li>
+                            <li><span>3 شهور</span> <strong>800 جنيه</strong></li>
+                            <li><span>6 شهور</span> <strong>1500 جنيه</strong></li>
                         </ul>
                     </div>
-                    <a href="#register" class="btn-card" style="text-align: center; text-decoration: none;">Join Us</a>
+                    <button class="btn-card open-form-trigger" style="width: 100%;">اشترك الآن</button>
                 </div>
 
-                <div class="service-card">
+                <div class="service-card hidden-element">
                     <div class="card-header">
                         <ion-icon name="fitness" class="card-icon"></ion-icon>
-                        <h2>BOXING CLUB</h2>
+                        <h2>نادي الملاكمة</h2>
                     </div>
-                    <p class="card-desc">Professional boxing training, heavy bags, ring sparring sessions, and endurance
-                        conditioning with certified trainers.</p>
-
+                    <p class="card-desc">تدريب ملاكمة احترافي، أكياس ملاكمة، وحلبة تدريب لرفع اللياقة البدنية وقوة
+                        التحمل.</p>
                     <div class="pricing-box">
-                        <h3>Available Plans:</h3>
+                        <h3>الأسعار المتاحة:</h3>
                         <ul>
-                            <li><span>1 Month </span> <strong>400 EGP</strong></li>
-                            <li><span>3 Months</span> <strong>1100 EGP</strong></li>
-                            <li><span>6 Months</span> <strong>2000 EGP</strong></li>
+                            <li><span>شهر واحد</span> <strong>400 جنيه</strong></li>
+                            <li><span>3 شهور</span> <strong>1100 جنيه</strong></li>
+                            <li><span>6 شهور</span> <strong>2000 جنيه</strong></li>
                         </ul>
                     </div>
-                    <a href="#register" class="btn-card" style="text-align: center; text-decoration: none;">Join Us</a>
+                    <button class="btn-card open-form-trigger" style="width: 100%;">اشترك الآن</button>
                 </div>
             </div>
         </section>
 
-        <section class="register-section" id="register">
-            <div class="register-container">
-                <h2>Claim Your <span class="neon-text">50% Summer Discount</span> Now!</h2>
-                <p>Leave your details below, and our coaches will contact you within 2 hours to activate your
-                    membership.</p>
-
-                <form id="gymForm">
-                    <div class="input-group">
-                        <ion-icon name="person-outline"></ion-icon>
-                        <input type="text" id="userName" name="Name" placeholder="Full Name" required>
-                    </div>
-                    <div class="input-group">
-                        <ion-icon name="call-outline"></ion-icon>
-                        <input type="text" id="userPhone" name="Phone" placeholder="Phone Number (11 digits)" required>
-                    </div>
-                    <button type="submit" class="btn-submit">Secure My Spot 🦾</button>
-                    <div id="messageBox"></div>
-                </form>
+        <section class="gallery-section" id="gallery">
+            <h2 class="sec-title">جولة في <span class="neon-text">المكان</span></h2>
+            <div class="gallery-grid hidden-element">
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?q=80&w=600" alt="صالة الحديد">
+                </div>
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=600" alt="أجهزة حديثة">
+                </div>
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=600"
+                        alt="حلبة الملاكمة"></div>
+                <div class="gallery-item"><img
+                        src="https://images.unsplash.com/photo-1517836357463-d25dfe09ce1e?q=80&w=600"
+                        alt="منطقة الكارديو"></div>
             </div>
         </section>
 
-        <section class="about-container" id="about">
-            <div class="about-content">
-                <h2 class="sec-title">About Us</h2>
-                <h2>WHO WE <span class="neon-text">ARE</span></h2>
-                <p>We are more than just a gym; we are a high-performance training hub engineered for those who refuse
-                    to settle. Combining cutting-edge fitness technology, elite certified coaches, and an unstoppable
-                    community, we provide the ultimate environment to forge your physique and unleash your inner beast.
-                </p>
-                <p>Whether your goal is bodybuilding, mastering boxing skills, or elite conditioning, we give you the
-                    tools, the atmosphere, and the science to shatter your limits.</p>
+        <!-- <section class="testimonials-section" id="testimonials">
+            <h2 class="sec-title">قصص <span class="neon-text">النجاح</span></h2>
+            <div class="testi-container hidden-element">
+                <div class="testi-card">
+                    <div class="stars"><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon
+                            name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon>
+                    </div>
+                    <p>"أفضل جيم في المنطقة بلا منازع. الأجهزة حديثة جداً والمدربين محترفين."</p>
+                    <h4>- أحمد محمود</h4>
+                </div>
+                <div class="testi-card">
+                    <div class="stars"><ion-icon name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon
+                            name="star"></ion-icon><ion-icon name="star"></ion-icon><ion-icon
+                            name="star-half"></ion-icon></div>
+                    <p>"بيئة ممتازة وتشجع على الاستمرارية. حاسبة السعرات والجدول فرقوا معايا جداً!"</p>
+                    <h4>- كريم حسن</h4>
+                </div>
+            </div>
+        </section> -->
+
+        <section class="faq-section" id="faq">
+            <h2 class="sec-title">الأسئلة <span class="neon-text">الشائعة</span></h2>
+            <div class="faq-container hidden-element">
+                <div class="faq-item">
+                    <button class="faq-question">ما هي الأجهزة المتوفرة في الجيم؟ <ion-icon
+                            name="chevron-down-outline"></ion-icon></button>
+                    <div class="faq-answer">
+                        <p>نمتلك أحدث الأجهزة العالمية المستوردة لتغطية كافة زوايا العضلات، بالإضافة لقسم كامل مخصص
+                            للكارديو وحرق الدهون.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">هل أحتاج لخبرة سابقة للبدء؟ <ion-icon
+                            name="chevron-down-outline"></ion-icon></button>
+                    <div class="faq-answer">
+                        <p>لا على الإطلاق. المدربون سيقومون بتوجيهك خطوة بخطوة من الصفر، بدءاً من التكنيك الصحيح للأجهزة
+                            وحتى تصميم نظامك الغذائي.</p>
+                    </div>
+                </div>
             </div>
         </section>
 
         <section class="contact" id="contact">
-            <h5>CONTACT US</h5>
+            <h5>تواصل معنا</h5>
+
+            <div class="working-hours hidden-element">
+                <p><ion-icon name="time-outline"></ion-icon> <strong>مواعيد الرجال:</strong> كل يوم من 2 فجراً إلى 12
+                    مساءً</p>
+                <p><ion-icon name="time-outline"></ion-icon> <strong>مواعيد السيدات:</strong> كل يوم من 8 صباحاً إلى 12
+                    ظهراً</p>
+                <p> <strong>العنوان :</strong>...................</p>
+
+            </div>
+
             <div class="contact-buttons">
-                <a href="mailto:mina.webd@gmail.com" target="_blank" class="contact-btn email-btn">
-                    <ion-icon name="mail-outline"></ion-icon>
-                    <span>Email Us</span>
-                </a>
-                <a href="https://wa.me/201148705202?text=أريد%20الاشتراك%20في%20الجيم" target="_blank"
-                    class="contact-btn whatsapp-btn">
-                    <ion-icon name="logo-whatsapp"></ion-icon>
-                    <span>WhatsApp</span>
-                </a>
+                <a href="https://facebook.com" target="_blank" class="contact-btn social-btn fb-btn"><ion-icon
+                        name="logo-facebook"></ion-icon></a>
+                <a href="https://instagram.com" target="_blank" class="contact-btn social-btn ig-btn"><ion-icon
+                        name="logo-instagram"></ion-icon></a>
+                <a href="mailto:mina.webd@gmail.com" target="_blank" class="contact-btn social-btn email-btn"><ion-icon
+                        name="mail-outline"></ion-icon></a>
+                <a href="https://wa.me/201148705202" target="_blank"
+                    class="contact-btn social-btn whatsapp-btn"><ion-icon name="logo-whatsapp"></ion-icon></a>
             </div>
         </section>
-
     </main>
 
     <footer>
         <div class="footer-container">
-            <p class="footer-thanks">Grateful you chose us, and we won't let you down! 🦾</p>
-            <span class="footer-rights">All Rights Reserved &copy; 2026 Oxygen Gym</span>
-            <p class="footer-author">
-                Made 🔥 by
-                <a href="mailto:mina.webd@gmail.com" class="my-name">Mina Maged</a>
-            </p>
+            <p class="footer-thanks">شكراً لاختيارك أكسجين جيم! 🔥</p>
+            <p class="footer-rights">&copy; 2026 جميع الحقوق محفوظة.</p>
+            <a href="./privacy.html" class="privacy-link">سياسة الخصوصية</a>
+            <p class="footer-author">تم التطوير بواسطة <a href="#" class="my-name">Mina Maged</a></p>
         </div>
     </footer>
+
+    <div id="registerModal" class="modal-overlay">
+        <div class="modal-card">
+            <span class="close-modal">&times;</span>
+            <h3>أمن مكانك الآن 🦾</h3>
+            <p class="discount-text">خصم الصيف 50% لفترة محدودة!</p>
+            <form id="gymForm">
+                <div class="input-group">
+                    <ion-icon name="person-outline"></ion-icon>
+                    <input type="text" id="userName" name="Name" placeholder="الاسم بالكامل" required>
+                    <span class="error-text" id="nameError"></span>
+                </div>
+                <div class="input-group">
+                    <ion-icon name="call-outline"></ion-icon>
+                    <input type="text" id="userPhone" name="Phone" placeholder="رقم الهاتف (11 رقم)" required>
+                    <span class="error-text" id="phoneError"></span>
+                </div>
+                <button type="submit" class="btn-submit" id="submitBtn">
+                    <span id="btnText">تأكيد الانضمام</span>
+                    <div class="spinner" id="btnSpinner" style="display: none;"></div>
+                </button>
+                <div id="messageBox"></div>
+            </form>
+        </div>
+    </div>
+
+    <div id="calcModal" class="modal-overlay">
+        <div class="modal-card calc-modal-card">
+            <span class="close-calc-modal close-modal">&times;</span>
+            <h3>حاسبة السعرات 🍏</h3>
+            <div class="calc-inputs">
+                <input type="number" id="calc-weight" placeholder="الوزن (كجم)">
+                <input type="number" id="calc-height" placeholder="الطول (سم)">
+                <input type="number" id="calc-age" placeholder="العمر">
+                <select id="calc-goal">
+                    <option value="1.2">ثبات الوزن (نشاط قليل)</option>
+                    <option value="1.5">تضخيم (زيادة عضلات)</option>
+                    <option value="1.0">تنشيف (خسارة دهون)</option>
+                </select>
+                <button onclick="calculateEverything()" class="btn-submit" style="width: 100%; margin-top: 10px;">احسب
+                    الآن</button>
+            </div>
+            <div id="calories-result" style="display: none; margin-top: 15px;"></div>
+        </div>
+    </div>
 
     <script src="./script.js"></script>
 </body>
